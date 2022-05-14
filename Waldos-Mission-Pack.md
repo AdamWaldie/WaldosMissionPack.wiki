@@ -1,8 +1,6 @@
 ![alt text](https://github.com/AdamWaldie/WaldosMissionPack/blob/main/Pictures/loading.jpg?raw=true)
 <p align="center">**Welcome to the Waldos Mission Pack Wiki!**</p>
 
-This pack is presently maintained by Waldo.
-
 # Rationale
 This project was originally envisioned as an easy to access, flexible alternative for new mission makers. Requiring little knowledge of the Arma 3 engine, mission makers can use this pack, and its associated features to enrich their missions without expending the level of effort required to see what's behind the proverbial curtain.
 
@@ -34,4 +32,7 @@ It was my intention that the pack has two aims:
 - TFAR (Inherrent support via 3Eden)
 - Zeus Enhanced & Compat
 - LAMBS Series of mods (Tutorial Mission Requires this, the pack can work without it)
-- All unit mods compatable
+- All unit mods compatible
+
+
+<p align="center">This pack is presently maintained solely by Waldo.</p>
