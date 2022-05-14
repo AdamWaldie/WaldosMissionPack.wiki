@@ -1,4 +1,4 @@
-The following will note the standards that we attempt to uphold in the making of this pack. As I am but one man, however, and with this being a side project, the pack will not always be to this standard. Refactor and "standard" passes are committed every three months or so to bring severe cases in line with this standard where possible.
+The following will note the standards that I attempt to uphold in the making of this pack. As I am but one man, however, and with this being a side project, the pack will not always be to this standard. Refactor and "standard" passes are committed every three months or so to bring severe cases in line with this standard where possible.
 
 # Documentation
 Document the usage and generalised workings of a script to the best extent possible using comments and a script header. Clarity of the purpose of the script, where and how it can or is used should be the highest priority for maintenance and end-user purposes.
