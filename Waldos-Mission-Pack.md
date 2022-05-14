@@ -1,6 +1,8 @@
 ![alt text](https://github.com/AdamWaldie/WaldosMissionPack/blob/main/Pictures/loading.jpg?raw=true)
 <p align="center">**Welcome to the Waldos Mission Pack Wiki!**</p>
 
+This pack is presently maintained by Waldo.
+
 # Rationale
 This project was originally envisioned as an easy to access, flexible alternative for new mission makers. Requiring little knowledge of the Arma 3 engine, mission makers can use this pack, and its associated features to enrich their missions without expending the level of effort required to see what's behind the proverbial curtain.
 
