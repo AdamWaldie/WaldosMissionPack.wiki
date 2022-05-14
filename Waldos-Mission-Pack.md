@@ -1,7 +1,7 @@
 ![alt text](https://github.com/AdamWaldie/WaldosMissionPack/blob/main/Pictures/loading.jpg?raw=true)
 <p align="center">**Welcome to the Waldos Mission Pack Wiki!**</p>
 
-# Rationale
+# About The Pack
 This project was originally envisioned as an easy to access, flexible alternative for new mission makers. Requiring little knowledge of the Arma 3 engine, mission makers can use this pack, and its associated features to enrich their missions without expending the level of effort required to see what's behind the proverbial curtain.
 
 Originally created for the mission makers of the Rooster Teeth Discord Arma group, this pack is now used in a small number of communities, due to its unrestricted versatility in loadout selection, and its relative ease of use. In its spread, it is hoped that this pack will act as a bridge to guide people through the basics of mission making, as well as support experienced mission makers to a higher degree.
