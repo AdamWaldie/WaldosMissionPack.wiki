@@ -1,4 +1,4 @@
-1. Download the latest Waldos Mission Pack (WMP-X.X.X in the releases area of this repository) & The Compositions to accompany it
+1. Download the [latest Waldos Mission Pack](https://github.com/AdamWaldie/WaldosMissionPack/releases/latest) & The Compositions to accompany it
 2. Copy everything from that folder into your mission.
 3. Ensure that the mission.sqm is unbinarized  (attributes --> General --> under Misc --> uncheck the "binarize the scenario file" box)
 4. Fill out the relevant information in description.ext as you like, you may also choose to replace the loading.jpg image as well.
