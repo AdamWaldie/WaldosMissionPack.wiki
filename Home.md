@@ -35,4 +35,4 @@ It was my intention that the pack has two aims:
 - All unit mods compatible
 
 
-<p align="center">**This pack is presently maintained solely by Waldo.**</p>
+<p align="center">This pack is presently maintained solely by Waldo.</p>
