@@ -20,3 +20,6 @@
 
 **IF USING ACRE2**
 * Player groups must be given a callsign (Click on the group --> Callsign) & have that callsign and radio frequiences assigned in init.sqf
+
+
+***
