@@ -9,21 +9,31 @@
 6. Waldos AI Tweak mode can be set in the init.sqf (DAY or NIGHT modes)
 7. Remove the UnitInsignias folder if its present * you dont want to use it.
 8. Edit init.sqf, initServer.sqf & initPlayerLocal.sqf as you like to add/remove different aspects of the pack.
-9. The compositions provided may hasten progress. They include by default examples of using most aspects of the packs functionality.
 
 
 ***
 
 
-**IF USING ACE 3**
+## IF USING ACE 3
 * Disable ACE 3 Respawn in server & Mission Addon Settings (Settings --> Addon Settings --> ACE Respawn)
 
 
 ***
 
 
-**IF USING ACRE2**
-* Player groups must be given a callsign (Click on the group --> Callsign) & have that callsign and radio frequiences assigned in init.sqf
+## IF USING ACRE2
+* Player groups must be given a callsign (Click on the group --> Callsign) & have that callsign and radio frequencies assigned in init.sqf
 
 
-***
+# Compositions
+Supplied for you are a number of compositions, available via a separate download on the release page.
+
+These contain a number of use cases which should expedite your mission building process, including setting up the pack's arsenal, supply crate and logistics systems.
+
+Other compositions include an example of a specific part of the pack - such as the Paradrop script and its accompanying "lost equipment & weapons on drop" script.
+
+
+# Exemplar Mission
+The exemplar mission download on the releases page provides a mission which houses a large amount of the pack's functionality from which you can inform your own mission making. It's regularly updated to be in line with the pack itself.
+
+It utilises a specific modlist, which you can find on the Wiki Homepage. Your missions do not need to follow this same modlist.
