@@ -1,5 +1,12 @@
 The following will note the standards that I attempt to uphold in the making of this pack. As I am but one man, however, and with this being a side project, the pack will not always be to this standard. Refactor and "standard" passes are committed every three months or so to bring severe cases in line with this standard where possible.
 
+# Text Editor
+You are free to select your own text editor for the creation or editing of your scripts, but I would advise selecting Visual Studio Code & Its SQF plugins. It'll make any script reading in Arma 3 easier on you! 
+- Visual Studio Code: https://code.visualstudio.com/
+- SQF Language Extension: https://marketplace.visualstudio.com/items?itemName=vlad333000.sqf
+- SQF Debugger Extension: https://marketplace.visualstudio.com/items?itemName=billw2011.sqf-debugger
+
+
 # Documentation
 Document the usage and generalised workings of a script to the best extent possible using comments and a script header. Clarity of the purpose of the script, where and how it can or is used should be the highest priority for maintenance and end-user purposes.
 
