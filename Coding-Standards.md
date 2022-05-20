@@ -38,5 +38,5 @@ Please adhere to the [ACE CODING GUIDELINES](https://github.com/acemod/ACE3/blob
 
 ## Specific differences to the ACE Coding Guidelines
 * Constants are types in full capitals: CONSTANT
-* Variables are to be in lower camel case: variablesAreFun
+* Variables are to be in lower camel case: variablesAreFun , _variablesAreFun 
 * Functions are to be in upper camel case: Waldo_fnc_UpperCamelCaseFunction
