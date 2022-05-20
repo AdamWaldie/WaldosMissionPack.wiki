@@ -14,14 +14,14 @@
 ***
 
 
-## IF USING ACE 3
+### IF USING ACE 3
 * Disable ACE 3 Respawn in server & Mission Addon Settings (Settings --> Addon Settings --> ACE Respawn)
 
 
 ***
 
 
-## IF USING ACRE2
+### IF USING ACRE2
 * Player groups must be given a callsign (Click on the group --> Callsign) & have that callsign and radio frequencies assigned in init.sqf
 
 
