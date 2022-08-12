@@ -1,4 +1,4 @@
-1. Download the [latest Waldos Mission Pack](https://github.com/AdamWaldie/WaldosMissionPack/releases/latest) & The Compositions to accompany it
+1. Download the [latest Waldos Mission Pack](https://github.com/AdamWaldie/WaldosMissionPack/releases/latest) (Thats the download Labelled with WMP-VersionNumber.zip) & The Compositions to accompany it
 2. Its recommended that you download Visual Studio Code & Its SQF plugins. Itll make any script reading in Arma 3 easier on you! 
     - Visual Studio Code: https://code.visualstudio.com/
     - SQF Language Extension: https://marketplace.visualstudio.com/items?itemName=vlad333000.sqf
