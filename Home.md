@@ -6,7 +6,7 @@ This project was originally envisioned as an easy to access, flexible alternativ
 
 Originally created for the mission makers of the Rooster Teeth Discord Arma group, this pack is now used in a small number of communities, due to its unrestricted versatility in loadout selection, and its relative ease of use. In its spread, it is hoped that this pack will act as a bridge to guide people through the basics of mission making, as well as support experienced mission makers to a higher degree.
 
-It was my intention that the pack has two aims:
+The pack has two aims:
 1. To provide an easy to use a supportive pack of functions and compositions to help newer, or less programmatically inclined, members of the mission maker community
 2. To provide extensive documentation to assist in the understanding of the pack, and by extension, the wider Arma programming world if so desired.
 
