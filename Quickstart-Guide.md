@@ -31,9 +31,3 @@ Supplied for you are a number of compositions, available via a separate download
 These contain a number of use cases which should expedite your mission building process, including setting up the pack's arsenal, supply crate and logistics systems.
 
 Other compositions include an example of a specific part of the pack - such as the Paradrop script and its accompanying "lost equipment & weapons on drop" script.
-
-
-# Exemplar Mission
-The exemplar mission download on the releases page provides a mission which houses a large amount of the pack's functionality from which you can inform your own mission making. It's regularly updated to be in line with the pack itself.
-
-It utilises a specific modlist, which you can find on the Wiki Homepage. Your missions do not need to follow this same modlist.
