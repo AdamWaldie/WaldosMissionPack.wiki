@@ -25,9 +25,9 @@ The pack has two aims:
 
 # Required Addons
 - CBA_A3
+- ACE 3
 
 # Supported Addons
-- ACE 3
 - ACRE 2 (You can disable this via missionParameters.sqf)
 - TFAR (Inherrent support via 3Eden)
 - Zeus Enhanced & Compat
