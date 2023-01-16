@@ -91,7 +91,6 @@ e.g.
 `[this, true, 1] call Waldo_fnc_MedicalCratePopulate;`
 
 
-
 # Limited Arsenal
 Function to create an ace limited arsenal on the object, limited to the equipment retrieved from the mission.sqm
 
@@ -107,6 +106,7 @@ Parameters:
 e.g.
 
 `[this, west, false] spawn Waldo_fnc_CreateLimitedArsenal;`
+
 
 
 # Logistics Quartermaster
@@ -126,6 +126,7 @@ Exemplar:
 Example which spawns logistics crates behind the interaction point, 4 meters away.
 
 `[this,180,4] call Waldo_fnc_SetupQuarterMaster; `
+
 
 ## Changing the Boxes The Quartermaster Spawns
 You can edit class of crate spawned for both medical and supply boxes in the initServer.sqf:
