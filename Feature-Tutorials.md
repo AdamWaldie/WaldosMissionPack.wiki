@@ -243,7 +243,7 @@ e.g.
 Below is an example of the construction script correctly setup. The ammo box is the object the player interacts with:
 ![Picture of the construction script in the editor](https://i.imgur.com/gYf9HQq.png)
 
-# Vehicle Camoflague
+# Vehicle Camo / Vehicle Ambush Script
 Associated Files: MissionScripts\Logistics\VehicleCamoScript\vehicleCamo.sqf
 
 A script which allows for the creation of "camo" objects to assist in hiding a vehicle in ambush. The script also accounts for limited dismounted movement around the vehicle in concealment (civ).
@@ -275,3 +275,4 @@ Example:
 
 Below is an example of a setup camo system in the eden editor. The Nazi Tank is the interaction object:
 ![Camo script example in the editor](https://i.imgur.com/dlyoKsk.png)
+
