@@ -11,7 +11,7 @@ Setting Up in Eden;
 * In the init of the vehicle, paste the example below, and alter it to suit your needs.
 
 Parameters:
-* _targetObject - the variable name of the vehicle/object you wish to attach the turret to.
+* _targetObject - the variable name of the vehicle/object you wish to attach the synchronised objects to.
 
 Example call:
 
