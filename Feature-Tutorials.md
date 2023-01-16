@@ -97,7 +97,7 @@ There are two modes available: DAY and NIGHT.
 
 Both can be selected via the init.sqf to change which is active, comment out the undesired setting and uncomment the desired setting.
 
-Below is the DAY mode function called uncommented, which places the AI into daytime mode.
+Below is the DAY mode function, uncommented, which places the AI into daytime mode.
 !["DAY" call Waldo_fnc_AITweak;](https://i.imgur.com/N1YXEBx.png)
 
 # Vehicle Actions & Paradrop
@@ -110,7 +110,7 @@ The following actions are available:
 * Player Dismount Side Selection for two-door helicopters (E.g UH-60)
 * Set ACE Cargo and movement settings for an object.
 
-CUP, RHS and Vanilla assets have these automatically applied by default, as well as preliminary support for medical class vehicles from any mod. As such if you are using such mods, you need to take no further action.
+CUP, RHS and Vanilla assets have these automatically applied by default, as well as preliminary support for medical class vehicles from any mod. As such if you are using these mods, you don't need to do anything else.
 
 ## Set Cargo Attributes
 Associated Files: MissionScripts\VehicleActionsSetup\SetCargoAttributes.sqf
@@ -141,4 +141,26 @@ Arguments:
 Example:
 * [this] call Waldo_fnc_AddExitActions;
 * [this, true] call Waldo_fnc_AddExitActions;
+
+## Paradrop/HALO Setup
+This is only required if the vehicle is not already set up by the pack during init.
+
+For the default setup, simply paste the below code into the init of the drop vehicle.
+
+`[this] call Waldo_fnc_VehicleJumpSetup;`
+
+You can also customise the parameters for all jump aircraft in the initServer.sqf Pictured below:
+
+![Plane Parameters](blob:https://imgur.com/dea50108-5398-44d5-83c6-34cb437983a8)
+
+Static Line:
+
+* WALDO_STATIC_MINALTITUDE is the minimum altitude the plane must exceed to perform a static line jump.
+* WALDO_STATIC_MAXALTITUDE is the maximum altitude the plane must not exceed to perform a static line jump.
+* WALDO_STATIC_MAXSPEED is the maximum speed the vehicle can travel before static line becomes unavailable.
+* WALDO_STATIC_STATICCHUTE is the class name of the chute you wish to use for static line jumps.
+
+HALO:
+* WALDO_PARA_HALOALTITUDE is the minimum altitude the plane must exceed to perform a HALO jump.
+* WALDO_PARA_HALOCHUTE is the class name of the chute you wish to use for HALO jumps.
 
