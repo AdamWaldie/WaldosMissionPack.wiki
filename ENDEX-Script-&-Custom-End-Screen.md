@@ -16,6 +16,9 @@ Alternatively, you could remotely execute it via a script:
 
 `remoteExec ["Waldo_fnc_ENDEX",0,true];`
 
+An example of it in use can be seen below:
+![Zeus Endex execution example](https://i.imgur.com/PBpewY8.png)
+
 # Custom End Screen
 At the base of the description.ext provided, you can find a custom end card section.
 
@@ -27,7 +30,10 @@ You can then end the mission with this custom end screen by executing the follow
 
 `["end1"] remoteExec ["BIS_fnc_endMission",0,true];`
 
+Below is an example of the custom mission end screen:
+![Mission End Screen Example](https://i.imgur.com/xmK9I1e.png)
+
 ## Zeus Usage
 You may also use the provided Zeus Enhanced modules in the pack to perform both of these actions. 
 
-Zeus Enhanced Modules provided with this pack are covered separately
+[Waldos Mission Pack Zeus Modules](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Mission-Pack-Zeus-Modules) are covered separately.
