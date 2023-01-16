@@ -24,9 +24,11 @@
 ### IF USING ACRE2
 * Player groups must be given a callsign (Click on the group --> Callsign) & have that callsign and radio frequencies assigned in init.sqf
 
+# Full Pack Features
+While this quickstart guide will setup the bare minimum of what is available in the pack, you may wish to reference [Feature Tutorials](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Feature-Tutorials), which provides a more comprehensive look at using the packs features.
 
 # Compositions
-Supplied for you are a number of compositions, available via a separate download on the release page.
+Supplied for you are several compositions, available via a separate download on the release page.
 
 These contain a number of use cases which should expedite your mission building process, including setting up the pack's arsenal, supply crate and logistics systems.
 
