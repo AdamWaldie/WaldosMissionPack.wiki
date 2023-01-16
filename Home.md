@@ -11,13 +11,10 @@ The pack has two aims:
 2. To provide extensive documentation to assist in understanding the pack and, if so desired, the wider Arma programming world.
 
 # Quickstart Guide and Tutorials
-I maintain this wiki regularly and keep it updated with tutorials on the vast majority of features in the pack, as well as providing a quickstart guide.
-
-[Quickstart Guide ](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Quickstart-Guide)
-
-[Feature Tutorials](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Feature-Tutorials)
-
-[Waldos Mission Pack Zeus Modules](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Mission-Pack-Zeus-Modules)
+I maintain this wiki regularly and keep it updated with tutorials on the vast majority of features in the pack and provide a quickstart guide:
+* [Quickstart Guide ](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Quickstart-Guide)
+* [Feature Tutorials](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Feature-Tutorials)
+* [Waldos Mission Pack Zeus Modules](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Mission-Pack-Zeus-Modules)
 
 # Pack Features
 - Loadout saving and respawn system
