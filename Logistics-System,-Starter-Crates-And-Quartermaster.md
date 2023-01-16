@@ -17,3 +17,82 @@ The following three rules must be adhered to for the logistics system to functio
 Failure to follow these rules will lead to unexpected results.
 
 # Logistics Features
+* Automated Supply, Medical and Starter Crates based on Player Loadouts.
+* Logistics Quartermaster to spawn Supplies, Medical Supplies, ACE Tracks, and ACE Wheels.
+* Limited ACE Arsenal based on Player Loadouts.
+* Mobile Command Post / MHQ integration so that the Mobile Command Post / MHQ can act as a Logistics Quartermaster.
+
+
+# Logistics Crates
+
+## Starter Crates
+
+This transforms the inventory of an object to house supplies, as well as allowing players to save their respawn loadout or use a limited/unlimited arsenal if enabled.
+
+Does the following:
+* Adds addaction to allow for the saving of loadout
+* Adds limited Ace Arsenal (Mission.sqm bound)
+* Adds supplies (Mission.sqm bound)
+
+
+Parameters:
+* _target - the object variable name you want this to apply to
+* _arsenal - boolean as tto whether you want an ACE/Vanilla arsenal or not
+* _crateSide - the side that the crate will populate equipment from. Options: West,East,Independent,Civilian
+* _unrestrictedArsenal - boolean as to whether you want the arsenal to be unrestricted or not.
+
+
+To call
+
+`[_target,_arsenal,_crateSide,_unrestrictedArsenal] spawn Waldo_fnc_DoStarterCrate;`
+
+e.g.
+
+`[this,true,west,false] spawn Waldo_fnc_DoStarterCrate;`
+
+## Supply Crate
+This function populates a supply crate, with basic medical supplied (quickclot & splints) based on players' inventory & weaponry in the mission.sqm
+
+Params:
+* _crate - object to populate (Passed from module where thee classname of the box is defined)
+* _size - scalar value to multiply medical supplycompliment
+* _crateSupplyside - (STRING) the side that the crate will populate equipment from. Options: west,east,independent,civilian
+* _fullCompliment - boolean (true/false) variable to dennote whether everything is to be added, or just that related to weapons & ammo
+
+Where the call is as follows:
+
+`[_crate, _size, _crateSupplyside, _fullCompliment] spawn Waldo_fnc_SupplyCratePopulate;`
+
+e.g.
+
+`[this, 1, west, false] spawn Waldo_fnc_SupplyCratePopulate;`
+
+## Medical Crate
+This function populates an advanced medical crate, with the option to enable the box as a field hospital if desired.
+
+Params:
+* _crate - object to populate
+* _isFacility - tickbox option to enable locational boost to medical skill
+* _scale - scalar value to multiply medical supply complement
+
+Where the call is as follows:
+
+`[_crate, _fieldHopsital, _size] call Waldo_fnc_MedicalCratePopulate;`
+
+e.g.
+
+`[this, true, 1] call Waldo_fnc_MedicalCratePopulate;`
+
+# Limited Arsenal
+Function to create an ace limited arsenal on the object, limited to the equipment retrieved from the mission.sqm
+
+Parameters:
+* _target - the object variable name you want this to apply to
+* _crateSupplyside - the side that the crate will populate equipment from. Options: West,East,Independent,Civilian
+* _preExisting - user-defined boolean for specifying whether an ace arsenal already exists on the object.
+
+`[_target,_crateSupplyside,_preExisting] spawn Waldo_fnc_CreateLimitedArsenal;`
+
+e.g.
+
+`[this, west, false] spawn Waldo_fnc_CreateLimitedArsenal;`
