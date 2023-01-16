@@ -23,7 +23,7 @@ Parameters:
 1. Title - The Title Text.
 2. Locale - The location you wish to appear.
 
-You may leave one or both parameters as an empty string as seen in the Ardennes example.
+You may leave one or both parameters as an empty string as seen in the Ardennes example which will default to normal.
 
 `["CUSTOM TITLE", "CUSTOM LOCALE"] spawn Waldo_fnc_InfoText;`
 
