@@ -116,3 +116,11 @@ Exemplar:
 With custom direction, the distance of the spawner from the object:
 
 `[this,180,4] call Waldo_fnc_SetupQuarterMaster; `
+
+## Changing the Boxes The Quartermaster Spawns
+You can edit class of crate spawned for both medical and supply boxes in the initServer.sqf:
+![Picture displaying the appropriate place in Initserver.sqf to change the boxes](https://i.imgur.com/0CdEY8U.png)
+
+**Logi_SupplyBoxClass** is the class of box which will spawn when ammo or resupply boxes are spawned.
+
+**Logi_MedicalBoxClass** is the class of box which will spawn when a medical box is spawned.
