@@ -1,3 +1,5 @@
+Associated Files: MissionScripts\Logistics\MHQ\MHQSetup.sqf
+
 A script which allows for the creation of a command post, acting as a respawn position, you may choose to combine this with the logistics quartermaster script if so desired.
 
 This can be both a stationary object, or a vehicle.
