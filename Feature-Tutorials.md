@@ -20,6 +20,5 @@ Third-party scripts will not be covered.
 * [Waldos Ai Tweak](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Ai-Tweak)
 * [Vehicle Ambush Script And Vehicle Camo](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Vehicle-Ambush-Script-And-Vehicle-Camo)
 * [Logistics System, Starter Crates And Quartermaster](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Logistics-System,-Starter-Crates-And-Quartermaster)
-
-
+* [Loadout Saving and Respawn](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Loadout-Saving-and-Respawn)
 
