@@ -1,3 +1,5 @@
+Associated Files: MissionScripts\Logistics\LogiHelpers\massAttachItems.sqf
+
 This script attaches multiple objects to a second object.
 
 Setting Up in Eden;
