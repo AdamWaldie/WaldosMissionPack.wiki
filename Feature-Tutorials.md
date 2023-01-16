@@ -110,12 +110,12 @@ The following actions are available:
 * Player Dismount Side Selection for two-door helicopters (E.g UH-60)
 * Set ACE Cargo and movement settings for an object.
 
-CUP, RHS and Vanilla assets have these automatically applied by default, as well as preliminary support for medical class vehicles from any mod, as such if you are using such mods, you need take no further action.
+CUP, RHS and Vanilla assets have these automatically applied by default, as well as preliminary support for medical class vehicles from any mod. As such if you are using such mods, you need to take no further action.
 
 ## Set Cargo Attributes
 Associated Files: MissionScripts\VehicleActionsSetup\SetCargoAttributes.sqf
 
-This function allows you to set the cargo space and size of the given object as well as if you can drag or carry it.
+This function allows you to set the cargo space and size of the given object and if you can drag or carry it.
 
 Arguments:
 * 0: Vehicle       <OBJECT>
@@ -130,3 +130,15 @@ Example:
 * [myCrate, -1, 2] call Waldo_fnc_SetCargoAttributes;
 * [myCrate, -1, 2, true, false] call Waldo_fnc_SetCargoAttributes;
 * [myCrate, nil, nil, true, false] call Waldo_fnc_SetCargoAttributes;
+
+## Exit Side Selection
+This function adds two addictions available for players in passenger positions to choose whether to exit to the left or right of the vehicle. Mission Makers should only attempt to apply this to helicopters with two side doors for expected results.
+
+Arguments:
+* 0: Object <OBJECT>
+* 1: Color Action <BOOL>
+
+Example:
+* [this] call Waldo_fnc_AddExitActions;
+* [this, true] call Waldo_fnc_AddExitActions;
+
