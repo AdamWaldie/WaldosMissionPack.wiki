@@ -4,7 +4,7 @@
 # About The Pack
 This project was initially envisioned as an easy-to-access, flexible alternative for new mission makers. Requiring little knowledge of the Arma 3 engine, mission makers can use this pack and its associated features to enrich their missions without expending the level of effort required to see what's behind the proverbial curtain.
 
-Created for the mission makers of the Rooster Teeth Discord Arma group, this pack is now used in over forty communities due to its unrestricted versatility in loadout selection and its relative ease of use. In its spread, it is hoped that this pack will act as a bridge to guide people through the basics of mission-making and support experienced mission-makers to a higher degree.
+Created initially for the mission makers of the Rooster Teeth Discord Arma group, this pack is in continued use by at least forty known units from all corners of the milsimsphere due to its unrestricted versatility and its relative ease of use. In its spread, it is hoped that this pack will act as a bridge to guide people through the basics of mission-making and support experienced mission-makers to a higher degree.
 
 The pack has two aims:
 1. To provide an easy-to-use and supportive pack of functions and compositions to help newer, or less programmatically inclined, members of the mission maker community
