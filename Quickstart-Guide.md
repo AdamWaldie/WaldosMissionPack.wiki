@@ -33,7 +33,7 @@ These contain a number of use cases which should expedite your mission building 
 Other compositions include an example of a specific part of the pack - such as the Paradrop script and its accompanying "lost equipment & weapons on drop" script.
 
 ## Composition Installation
-1. Download WMP-(VersionNumber)-Compositions from the [latest release](https://github.com/AdamWaldie/WaldosMissionPack/releases/latest).
+1. Download WMP_Compositions-versionNumber.zip (E.g WMP_Compositions-v4.6.1.zip) from the [latest release](https://github.com/AdamWaldie/WaldosMissionPack/releases/latest).
 2. Navigate to your Arma 3 Profile folder in your documents.
 3. Open your compositions folder
 4. Drag and drop the contents from the downloaded compositions folder into your compositions folder.
