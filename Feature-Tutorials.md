@@ -4,7 +4,7 @@ It is not exhaustive but covers most of the features most helpful to mission mak
 
 The basic Setup is covered in the [Quickstart Guide ](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Quickstart-Guide).
 
-Zeus Enhanced Modules will be covered separately.
+[Waldos Mission Pack Zeus Modules](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Mission-Pack-Zeus-Modules) are covered separately.
 
 Third-party scripts will not be covered.
 
