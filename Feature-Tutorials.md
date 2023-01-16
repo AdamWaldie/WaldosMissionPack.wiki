@@ -132,6 +132,8 @@ Example:
 * `[myCrate, nil, nil, true, false] call Waldo_fnc_SetCargoAttributes;`
 
 ## Exit Side Selection
+Associated Files: MissionScripts\VehicleActionsSetup\AddExitAction.sqf
+
 This function adds two addictions available for players in passenger positions to choose whether to exit to the left or right of the vehicle. Mission Makers should only attempt to apply this to helicopters with two side doors for expected results.
 
 Arguments:
@@ -143,6 +145,8 @@ Example:
 * `[this, true] call Waldo_fnc_AddExitActions;`
 
 ## Paradrop/HALO Setup
+Associated Files: MissionScripts\Paradrop
+
 This is only required if the vehicle is not already set up by the pack during init.
 
 For the default setup, simply paste the below code into the init of the drop vehicle.
@@ -157,10 +161,48 @@ Static Line:
 
 * **WALDO_STATIC_MINALTITUDE** is the minimum altitude the plane must exceed to perform a static line jump.
 * **WALDO_STATIC_MAXALTITUDE** is the maximum altitude the plane must not exceed to perform a static line jump.
-* **WALDO_STATIC_MAXSPEED** is the maximum speed the vehicle can travel before static line becomes unavailable.
+* **WALDO_STATIC_MAXSPEED** is the maximum vehicle speed before the static line becomes unavailable.
 * **WALDO_STATIC_STATICCHUTE** is the class name of the chute you wish to use for static line jumps.
 
 HALO:
 * **WALDO_PARA_HALOALTITUDE** is the minimum altitude the plane must exceed to perform a HALO jump.
 * **WALDO_PARA_HALOCHUTE** is the class name of the chute you wish to use for HALO jumps.
 
+# Teleportation & Move Into Cargo Interactions
+Associated Files:
+* MissionScripts\Paradrop\moveInCargoPlane.sqf
+* MissionScripts\Logistics\LogiHelpers\teleport.sqf
+
+Both of these scripts perform teleportation and can be applied to any object. They have been grouped here for convenience.
+
+## Teleport Object
+This teleports a target to a given marker or any other kind of object.
+
+Parameters:
+* 0: Object <OBJECT>
+* 1: Label text <STRING>
+* 2: Destination <MARKER/OBJECT/LOCATION/GROUP/TASK>
+
+
+Examples:
+* `[this,"Teleport - Airfield", Airstrip] call Waldo_fnc_Teleport`  <- Arma 3 Map Location (Predefined)
+* `[this,"Teleport - Base", MyBase] call Waldo_fnc_Teleport ` <- Object
+* `[this,"Teleport - Bart", "FOB_Bart"] call Waldo_fnc_Teleport` <- Arma 3 Map Location (Predefined)
+* `[this,"Teleport - Base", "respawn_west"] call Waldo_fnc_Teleport` <- Marker variable name
+
+Please note that this script requires the destination to have a variable name to reference.
+
+## Move-In Cargo Object
+
+This function adds a "move-in-cargo" teleporter to an object, which allows a player to use an addaction to board an aircraft already in the air. Helpful in shortening drop times.
+
+Arguments:
+* 0: Teleporter Object
+* 1: Aircraft variable Name To Teleport Into
+* 2: Custom String Name For the Plane (Optional)
+
+Example:
+* `[this, aircraft] call Waldo_fnc_MoveInCargoPlane;`
+* `[this, aircraft, "ARGUS 1-4"] call Waldo_fnc_MoveInCargoPlane;`
+
+Please note that this script requires the destination to have a variable name to reference.
