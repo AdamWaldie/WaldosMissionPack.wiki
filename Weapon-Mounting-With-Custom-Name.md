@@ -9,4 +9,4 @@ Example call:
 
 In turret init:
 
-[turretVariableName, VehiclevariableName,"Custom Name For Turret"] call Waldo_fnc_VehicleMountedWeapon;
+`[turretVariableName, VehiclevariableName,"Custom Name For Turret"] call Waldo_fnc_VehicleMountedWeapon;`
