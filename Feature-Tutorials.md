@@ -155,12 +155,12 @@ You can also customise the parameters for all jump aircraft in the initServer.sq
 
 Static Line:
 
-* **WALDO_STATIC_MINALTITUDE **is the minimum altitude the plane must exceed to perform a static line jump.
-* **WALDO_STATIC_MAXALTITUDE **is the maximum altitude the plane must not exceed to perform a static line jump.
-* **WALDO_STATIC_MAXSPEED **is the maximum speed the vehicle can travel before static line becomes unavailable.
+* **WALDO_STATIC_MINALTITUDE** is the minimum altitude the plane must exceed to perform a static line jump.
+* **WALDO_STATIC_MAXALTITUDE** is the maximum altitude the plane must not exceed to perform a static line jump.
+* **WALDO_STATIC_MAXSPEED** is the maximum speed the vehicle can travel before static line becomes unavailable.
 * **WALDO_STATIC_STATICCHUTE** is the class name of the chute you wish to use for static line jumps.
 
 HALO:
-* **WALDO_PARA_HALOALTITUDE **is the minimum altitude the plane must exceed to perform a HALO jump.
-* **WALDO_PARA_HALOCHUTE **is the class name of the chute you wish to use for HALO jumps.
+* **WALDO_PARA_HALOALTITUDE** is the minimum altitude the plane must exceed to perform a HALO jump.
+* **WALDO_PARA_HALOCHUTE** is the class name of the chute you wish to use for HALO jumps.
 
