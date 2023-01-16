@@ -99,3 +99,34 @@ Both can be selected via the init.sqf to change which is active, comment out the
 
 Below is the DAY mode function called uncommented, which places the AI into daytime mode.
 !["DAY" call Waldo_fnc_AITweak;](https://i.imgur.com/N1YXEBx.png)
+
+# Vehicle Actions & Paradrop
+Associated Files: 
+* MissionScripts\VehicleActionsSetup
+* MissionScripts\Paradrop
+
+The following actions are available:
+* Static Line Parachuting and Halo Jumping
+* Player Dismount Side Selection for two-door helicopters (E.g UH-60)
+* Set ACE Cargo and movement settings for an object.
+
+CUP, RHS and Vanilla assets have these automatically applied by default, as well as preliminary support for medical class vehicles from any mod, as such if you are using such mods, you need take no further action.
+
+## Set Cargo Attributes
+Associated Files: MissionScripts\VehicleActionsSetup\SetCargoAttributes.sqf
+
+This function allows you to set the cargo space and size of the given object as well as if you can drag or carry it.
+
+Arguments:
+* 0: Vehicle       <OBJECT>
+* 1: Cargo Space   <NUMBER> (nil to keep default value)
+* 2: Cargo Size    <NUMBER> (nil to keep default value) 
+* 3: Draggable     <BOOLEAN> (Default; true)
+* 4: Carryable     <BOOLEAN> (Default; true)
+
+Example:
+* [myTruck] call Waldo_fnc_SetCargoAttributes;
+* [myTruck, 30, -1] call Waldo_fnc_SetCargoAttributes;
+* [myCrate, -1, 2] call Waldo_fnc_SetCargoAttributes;
+* [myCrate, -1, 2, true, false] call Waldo_fnc_SetCargoAttributes;
+* [myCrate, nil, nil, true, false] call Waldo_fnc_SetCargoAttributes;
