@@ -10,6 +10,15 @@ The pack has two aims:
 1. To provide an easy-to-use and supportive pack of functions and compositions to help newer, or less programmatically inclined, members of the mission maker community
 2. To provide extensive documentation to assist in understanding the pack and, if so desired, the wider Arma programming world.
 
+# Quickstart Guide and Tutorials
+I maintain this wiki regularly and keep it updated with tutorials on the vast majority of features in the pack, as well as providing a quickstart guide.
+
+[Quickstart Guide ](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Quickstart-Guide)
+
+[Feature Tutorials](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Feature-Tutorials)
+
+[Waldos Mission Pack Zeus Modules](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Mission-Pack-Zeus-Modules)
+
 # Pack Features
 - Loadout saving and respawn system
 - Automatic ACRE2 Radio setup and respawn handling - based on mission makers' specification in init.sqf
