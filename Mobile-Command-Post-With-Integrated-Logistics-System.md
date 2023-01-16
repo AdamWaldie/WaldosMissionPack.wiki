@@ -31,14 +31,21 @@ if _logistics is utilised:
 
 Example:
 
-// Default old construction audio
+Default:
 `[this] call Waldo_fnc_MHQSetup; `
 
-// Modern construction audio
+Modern construction audio:
 `[this,true] call Waldo_fnc_MHQSetup;`
 
-// Logistics system with spawner 4m to the rear of the vehicle 
+Logistics system with spawner 4m to the rear of the vehicle:
 `[this,true,true,180,4] call Waldo_fnc_MHQSetup;`
 
 Below is an example of a properly setup MHQ, the Halftrack is the interaction object:
 ![MHQ example](https://i.imgur.com/Rz9KwXL.png)
+
+**You can edit class of crate spawned for both medical and supply boxes in the initServer.sqf:**
+![Picture displaying the appropriate place in Initserver.sqf to change the boxes](https://i.imgur.com/0CdEY8U.png)
+
+**Logi_SupplyBoxClass** is the class of box which will spawn when ammo or resupply boxes are spawned.
+
+**Logi_MedicalBoxClass** is the class of box which will spawn when a medical box is spawned.
