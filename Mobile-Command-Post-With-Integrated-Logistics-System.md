@@ -19,7 +19,7 @@ This allows a number of objects, as selected via the syncing of a named gamelogi
 * Allows any Vehicle or Object to be a deployable respawn. Vehicle will be attached to the vehicle during movement while object respawns are static.
 * Creates a randomised Command Post name and marker on the map.
 * Changes the respawn side depending on who deployed it.
-* Allows for the optional deployment of logistics supplies if enabled and the logistics system is active.
+* Allows for the optional deployment of logistics supplies if enabled and the [logistics System](Hey mate, you mind taking a look around the mission pack wiki? https://github.com/AdamWaldie/WaldosMissionPack/wiki Just see how you find it before I push it out to the masses) is active.
 
 Parameters:
 * _target - Vehicle or Object to use as the Mobile headquarters
