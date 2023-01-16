@@ -13,6 +13,8 @@ To respawn with what you died with, you can uncomment the noted section in the i
 
 This is all you need to do.
 
+![IPL](https://i.imgur.com/L1JxR3C.png)
+
 # Manual Loadout saving
 
 Players can manually save their loadout at any starter crate, or the mission maker could use one of the below implementations to save player loadouts:
