@@ -31,3 +31,11 @@ Supplied for you are a number of compositions, available via a separate download
 These contain a number of use cases which should expedite your mission building process, including setting up the pack's arsenal, supply crate and logistics systems.
 
 Other compositions include an example of a specific part of the pack - such as the Paradrop script and its accompanying "lost equipment & weapons on drop" script.
+
+## Composition Installation
+1. Download WMP-(VersionNumber)-Compositions from the latest release.
+2. Navigate to your Arma 3 Profile folder in your documents.
+3. Open your compositions folder
+4. Drag and drop the contents from the downloaded compositions folder into your compositions folder.
+
+If you already have an older version of the compositions, it is wise to delete them first and then copy across the new compositions.
