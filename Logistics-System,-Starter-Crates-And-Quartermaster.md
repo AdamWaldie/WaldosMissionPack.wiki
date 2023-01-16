@@ -23,6 +23,7 @@ Failure to follow these rules will lead to unexpected results.
 * Mobile Command Post / MHQ integration so that the Mobile Command Post / MHQ can act as a Logistics Quartermaster.
 
 
+
 # Logistics Crates
 
 ## Starter Crates
@@ -83,6 +84,8 @@ e.g.
 
 `[this, true, 1] call Waldo_fnc_MedicalCratePopulate;`
 
+
+
 # Limited Arsenal
 Function to create an ace limited arsenal on the object, limited to the equipment retrieved from the mission.sqm
 
@@ -96,3 +99,20 @@ Parameters:
 e.g.
 
 `[this, west, false] spawn Waldo_fnc_CreateLimitedArsenal;`
+
+
+# Logistics Quartermaster
+This is used to set up the logistics spawning system via the "Quartermaster". The Quartermaster is an object or NPC which acts as the spawner for supply boxes & equipment.
+
+Params:
+* _target - The quartermaster from which you can select these actions
+* _offsetDegrees - determines the bearing around the vehicle the spawner will be. Based on vehicle heading, not compass. E.g 0 = Front, 90 = Right, 180 = Rear, 270 = Left.
+* _offsetDistance - determines how far away from the vehicle the logistics spawner will be.
+
+Exemplar:
+
+`[this] call Waldo_fnc_SetupQuarterMaster; `
+
+With custom direction, the distance of the spawner from the object:
+
+`[this,180,4] call Waldo_fnc_SetupQuarterMaster; `
