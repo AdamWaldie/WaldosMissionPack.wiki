@@ -28,14 +28,20 @@ The below is the most basic form, this will function adequately in most maps.
 
 You can also customise the information text directly by providing additional parameters. 
 
-The first additional entry will be the title, while the second will be the location. 
+Parameters:
+1. Title - The Title Text.
+2. Locale - The location you wish to appear.
 
 You may leave one or both parameters as an empty string as seen in the Ardennes example.
 
-`["CUSTOM TITLE", "CUSTOM LOCATION"] spawn Waldo_fnc_InfoText;`
+`["CUSTOM TITLE", "CUSTOM LOCALE"] spawn Waldo_fnc_InfoText;`
 
-This may be required when you are using a map which has a weird extension, to use an example - the Ardennes map from Northen Fronts has this extension: SWU_Ardennes_1940.
+This may be required when you are using a map which has a weird extension. For example, the Ardennes map from Northen Fronts has this extension: SWU_Ardennes_1940. This displays ingame in the same formatting, so it is required to manually specify the locale parameter.
 
 `["","Montherme, Belguim"] call Waldo_fnc_InfoText;`
 
-# 
+# ACRE 2 Radio Init Script.
+Associated Files: MissionScripts\MissionFlow\ACRE2Init.sqf
+
+
+
