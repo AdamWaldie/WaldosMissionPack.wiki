@@ -26,7 +26,7 @@ Vehicle radios cannot be set in this way.
 
 3. The mission maker must then specify the radio channels each radio will be set to for each group with the following format:
 
-["Callsign",343RadioChannel,152RadioChannel,148RadioChannel,117FRadioChannel]
+`["Callsign",343RadioChannel,152RadioChannel,148RadioChannel,117FRadioChannel]`
 
 Where the "Callsign" matches the group name you have entered in the Callsign attribute of the group.
 
