@@ -123,7 +123,7 @@ Exemplar:
 
 `[this] call Waldo_fnc_SetupQuarterMaster; `
 
-With custom direction, the distance of the spawner from the object:
+Example which spawns logistics crates behind the interaction point, 4 meters away.
 
 `[this,180,4] call Waldo_fnc_SetupQuarterMaster; `
 
