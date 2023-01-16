@@ -28,7 +28,9 @@ Failure to follow these rules will lead to unexpected results.
 
 ## Starter Crates
 
-This transforms the inventory of an object to house supplies, as well as allowing players to save their respawn loadout or use a limited/unlimited arsenal if enabled.
+This transforms an object's inventory to house supplies, allowing players to save their respawn loadout or use a limited/unlimited arsenal if enabled.
+
+Simply paste and edit the example below into an object's init to turn it into a starter crate.
 
 Does the following:
 * Adds addaction to allow for the saving of loadout
@@ -54,6 +56,8 @@ e.g.
 ## Supply Crate
 This function populates a supply crate, with basic medical supplied (quickclot & splints) based on players' inventory & weaponry in the mission.sqm
 
+Simply paste and edit the example below into an object's init to turn it into a supplycrate.
+
 Params:
 * _crate - object to populate (Passed from module where thee classname of the box is defined)
 * _size - scalar value to multiply medical supplycompliment
@@ -70,6 +74,8 @@ e.g.
 
 ## Medical Crate
 This function populates an advanced medical crate, with the option to enable the box as a field hospital if desired.
+
+Simply paste and edit the example below into an object's init to turn it into a medical crate.
 
 Params:
 * _crate - object to populate
@@ -89,6 +95,8 @@ e.g.
 # Limited Arsenal
 Function to create an ace limited arsenal on the object, limited to the equipment retrieved from the mission.sqm
 
+Simply paste and edit the example below into an object's init to turn it into a limited arsenal.
+
 Parameters:
 * _target - the object variable name you want this to apply to
 * _crateSupplyside - the side that the crate will populate equipment from. Options: West,East,Independent,Civilian
@@ -103,6 +111,8 @@ e.g.
 
 # Logistics Quartermaster
 This is used to set up the logistics spawning system via the "Quartermaster". The Quartermaster is an object or NPC which acts as the spawner for supply boxes & equipment.
+
+Simply paste and edit the example below into an object's init to turn it into a quartermaster.
 
 Params:
 * _target - The quartermaster from which you can select these actions
