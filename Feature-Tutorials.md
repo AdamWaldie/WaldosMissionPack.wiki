@@ -125,11 +125,11 @@ Arguments:
 * 4: Carryable     <BOOLEAN> (Default; true)
 
 Example:
-* [myTruck] call Waldo_fnc_SetCargoAttributes;
-* [myTruck, 30, -1] call Waldo_fnc_SetCargoAttributes;
-* [myCrate, -1, 2] call Waldo_fnc_SetCargoAttributes;
-* [myCrate, -1, 2, true, false] call Waldo_fnc_SetCargoAttributes;
-* [myCrate, nil, nil, true, false] call Waldo_fnc_SetCargoAttributes;
+* `[myTruck] call Waldo_fnc_SetCargoAttributes;`
+* `[myTruck, 30, -1] call Waldo_fnc_SetCargoAttributes;`
+* `[myCrate, -1, 2] call Waldo_fnc_SetCargoAttributes;`
+* `[myCrate, -1, 2, true, false] call Waldo_fnc_SetCargoAttributes;`
+* `[myCrate, nil, nil, true, false] call Waldo_fnc_SetCargoAttributes;`
 
 ## Exit Side Selection
 This function adds two addictions available for players in passenger positions to choose whether to exit to the left or right of the vehicle. Mission Makers should only attempt to apply this to helicopters with two side doors for expected results.
@@ -139,8 +139,8 @@ Arguments:
 * 1: Color Action <BOOL>
 
 Example:
-* [this] call Waldo_fnc_AddExitActions;
-* [this, true] call Waldo_fnc_AddExitActions;
+* `[this] call Waldo_fnc_AddExitActions;`
+* `[this, true] call Waldo_fnc_AddExitActions;`
 
 ## Paradrop/HALO Setup
 This is only required if the vehicle is not already set up by the pack during init.
@@ -155,12 +155,12 @@ You can also customise the parameters for all jump aircraft in the initServer.sq
 
 Static Line:
 
-* WALDO_STATIC_MINALTITUDE is the minimum altitude the plane must exceed to perform a static line jump.
-* WALDO_STATIC_MAXALTITUDE is the maximum altitude the plane must not exceed to perform a static line jump.
-* WALDO_STATIC_MAXSPEED is the maximum speed the vehicle can travel before static line becomes unavailable.
-* WALDO_STATIC_STATICCHUTE is the class name of the chute you wish to use for static line jumps.
+* **WALDO_STATIC_MINALTITUDE **is the minimum altitude the plane must exceed to perform a static line jump.
+* **WALDO_STATIC_MAXALTITUDE **is the maximum altitude the plane must not exceed to perform a static line jump.
+* **WALDO_STATIC_MAXSPEED **is the maximum speed the vehicle can travel before static line becomes unavailable.
+* **WALDO_STATIC_STATICCHUTE** is the class name of the chute you wish to use for static line jumps.
 
 HALO:
-* WALDO_PARA_HALOALTITUDE is the minimum altitude the plane must exceed to perform a HALO jump.
-* WALDO_PARA_HALOCHUTE is the class name of the chute you wish to use for HALO jumps.
+* **WALDO_PARA_HALOALTITUDE **is the minimum altitude the plane must exceed to perform a HALO jump.
+* **WALDO_PARA_HALOCHUTE **is the class name of the chute you wish to use for HALO jumps.
 
