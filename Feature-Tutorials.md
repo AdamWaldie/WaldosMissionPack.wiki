@@ -151,7 +151,7 @@ For the default setup, simply paste the below code into the init of the drop veh
 
 You can also customise the parameters for all jump aircraft in the initServer.sqf Pictured below:
 
-![Plane Parameters](blob:https://imgur.com/dea50108-5398-44d5-83c6-34cb437983a8)
+![Plane Parameters](https://i.imgur.com/qrayy7a.png)
 
 Static Line:
 
