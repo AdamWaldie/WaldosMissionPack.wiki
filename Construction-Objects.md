@@ -6,7 +6,7 @@ Objects must be pre-placed in the editor around the item you wish to build from,
 
 Construction objects can be transported in ACE cargo and retain its abilities.
 
-Setting Up in Eden;
+### Setting Up in Eden;
 * Place the object or object that you want to have the respawn deployable from, and provide it a variable name
 * Place a Game Logic down as close as possible to the object. This can be found near the same menu as Modules.
 * Place any objects you wish to appear when the object is interacted with..
@@ -14,7 +14,7 @@ Setting Up in Eden;
 * Select all the objects that will be deployable, right-click and synchronise them to the Game Logic.
 * In the object's init, paste the example below, and alter it to suit your needs.
 
-Parameters:
+### Parameters:
 * _target - Vehicle or Object to use as the interactable to build synced objects from
 * _UseModernConsturctionAudio - boolean (true/false) | Options: True = Modern construction Noises, False = Old Wooden Sounding Construction Noises.
 
