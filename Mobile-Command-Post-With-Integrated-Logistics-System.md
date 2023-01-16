@@ -43,7 +43,7 @@ Logistics system with spawner 4m to the rear of the vehicle:
 Below is an example of a properly setup MHQ, the Halftrack is the interaction object:
 ![MHQ example](https://i.imgur.com/Rz9KwXL.png)
 
-### Changing The Box Class
+### Changing the Boxes The Quartermaster Spawns
 
 **You can edit class of crate spawned for both medical and supply boxes in the initServer.sqf:**
 ![Picture displaying the appropriate place in Initserver.sqf to change the boxes](https://i.imgur.com/0CdEY8U.png)
