@@ -83,14 +83,7 @@ Please note that all parameters must be given regardless of whether that group h
 
 Below is an example of the code, and the associated ingame setup to make this system work.
 
-`private _UnitRadioSetups = [
-    //In format ["Callsign",343RadioChannel,152RadioChannel,148RadioChannel,117FRadioChannel]
-    // The last line should not have a , at the end.
-    // Callsigns should be in "", and radio channels should be without "".
-    ["Odin",4,2,3,4],
-    ["Thor",1,2,3,4]
-];
-[_UnitRadioSetups] call Waldo_fnc_ACRE2Init;`
+![Example of a ACRE2 setup call from init.sqf](https://i.imgur.com/TqJlhgH.png)
 
 ![Example of Thor and Odin groups, named correctly in callsign](https://i.imgur.com/QCGhr49.png)
 
