@@ -18,18 +18,18 @@ I maintain this wiki regularly and keep it updated with tutorials on the vast ma
 
 # Pack Features
 - Loadout saving and respawn system
-- Automatic ACRE2 Radio setup and respawn handling - based on mission makers' specification in init.sqf
-- Custom loadout & logistics system, which scrapes the kits of all playable characters on a particular side to fulfil base logistical needs - such as starter crates and supply crates. (Dependant on the loadouts being edited ACE or Vanilla arsenal in the editor, and the disabling of scenario binarization)
+- Automatic ACRE2 Radio setup and respawn handling - based on mission makers specification in init.sqf
+- Custom loadout & logistics system which scrapes the kits of all playable characters to fulfil base logistical needs - such as starter crates and supply crates. (Disable scenario Binarization, and edit loadouts via ACE Arsenal to ensure 100% satisfaction)
+- Vehicle Ambush/Camo scripts.
 - Vehicle unflipping actions
 - Simple AI convoy script expanded and enhanced from Tovas original.
 - Teleportation Script
 - Endex & Safestart Scripts
-- Mobile Headquarters Script (With Logistics).
-- Vehicle Camo & Ambush script.
 - Custom Zeus Enhanced modules for in-game access to the logistics system and ENDEX scripts.
 - HALO & Static Line Jump Scripts with equipment & weapon loss simulation.
+- [WIP] Virtual Vehicle Deployment Garage
 - Extensively documented files to learn how it works, and make use of this pack!
-- Mission Pack Compositions to hasten the learning and mission-building process
+- Mission Pack Compositions to hasten the learning and mission building process
 
 # Required Addons
 - CBA_A3
