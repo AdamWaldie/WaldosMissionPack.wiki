@@ -1,4 +1,4 @@
-Associated Files: MissionScripts\MissionFlow\ENDEX.sqf
+_Associated Files: MissionScripts\MissionFlow\ENDEX.sqf_
 
 # ENDEX
 The ENDEX script performs the following actions:
