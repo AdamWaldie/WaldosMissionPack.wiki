@@ -1,6 +1,6 @@
-Associated Files: 
-* MissionScripts\VehicleActionsSetup
-* MissionScripts\Paradrop
+_Associated Files: _
+* _MissionScripts\VehicleActionsSetup_
+* _MissionScripts\Paradrop_
 
 The following actions are available:
 * Static Line Parachuting and Halo Jumping
