@@ -1,6 +1,6 @@
-Associated Files:
-* MissionScripts\Paradrop\moveInCargoPlane.sqf
-* MissionScripts\Logistics\LogiHelpers\teleport.sqf
+_Associated Files:_
+_* MissionScripts\Paradrop\moveInCargoPlane.sqf_
+_* MissionScripts\Logistics\LogiHelpers\teleport.sqf_
 
 Both of these scripts perform teleportation and can be applied to any object. They have been grouped here for convenience.
 
