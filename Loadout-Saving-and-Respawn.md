@@ -1,4 +1,4 @@
-Associated Files: initPlayerLocal.sqf
+_Associated Files: initPlayerLocal.sqf_
 
 # General Setup
 Loadout saving is automatically set up as soon as the pack is merged into your mission folder.
