@@ -1,4 +1,4 @@
-Associated Files: MissionScripts\Logistics\LogiHelpers\massAttachItems.sqf
+_Associated Files: MissionScripts\Logistics\LogiHelpers\massAttachItems.sqf_
 
 This script attaches multiple objects to a second object.
 
