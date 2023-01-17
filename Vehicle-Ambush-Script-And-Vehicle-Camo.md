@@ -1,4 +1,4 @@
-Associated Files: MissionScripts\Logistics\VehicleCamoScript\vehicleCamo.sqf
+_Associated Files: MissionScripts\Logistics\VehicleCamoScript\vehicleCamo.sqf_
 
 A script which allows for the creation of "camo" objects to assist in hiding a vehicle in ambush. The script also accounts for limited dismounted movement around the vehicle in concealment (civ).
 
