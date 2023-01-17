@@ -1,4 +1,4 @@
-Associated Files: MissionScripts\Logistics\Construction\ConstructionObjects.sqf
+_Associated Files: MissionScripts\Logistics\Construction\ConstructionObjects.sqf_
 
 This function allows you to fake the construction of defences/objects/scenery from a single object via Ace Interaction.
 
