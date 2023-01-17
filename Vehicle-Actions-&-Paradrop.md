@@ -1,4 +1,4 @@
-_Associated Files: _
+_Associated Files:_
 * _MissionScripts\VehicleActionsSetup_
 * _MissionScripts\Paradrop_
 
