@@ -1,4 +1,4 @@
-Associated Files: MissionScripts\Logistics\Crates
+_Associated Files: MissionScripts\Logistics\Crates_
 
 The logistics system in WaldosMissionPack is more automated than most of the comparable script packs.
 
