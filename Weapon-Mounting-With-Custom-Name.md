@@ -1,4 +1,4 @@
-Associated Files: MissionScripts\Logistics\LogiHelpers\attachedWeapon.sqf
+_Associated Files: MissionScripts\Logistics\LogiHelpers\attachedWeapon.sqf_
 
 This script attaches an object (weapon) to a vehicle object and provides a method to switch into the mounted weapon from the vehicle it is attached to and vice versa.
 
