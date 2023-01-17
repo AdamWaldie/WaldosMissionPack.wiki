@@ -1,4 +1,4 @@
-Associated Files: MissionScripts\MissionFlow\infoText.sqf
+_Associated Files: MissionScripts\MissionFlow\infoText.sqf_
 
 This feature is designed to create a formatted and easily customised title text sequence to run on mission start, displaying the following information:
 1. Mission Title (Pulled from the description.ext or manually specified by the mission maker)
