@@ -43,3 +43,6 @@ Below is an example of the code, and the associated ingame setup to make this sy
 ![Example of a ACRE2 setup call from init.sqf](https://i.imgur.com/TqJlhgH.png)
 
 ![Example of Thor and Odin groups, named correctly in callsign](https://i.imgur.com/QCGhr49.png)
+
+
+Please note that this script is designed for accessibility over controllability. As such multiple radios of the same type will be set to the same radio channel. I am currently investigating alternative implementations which would not require as much detail from you, the end user, to remedy this.
