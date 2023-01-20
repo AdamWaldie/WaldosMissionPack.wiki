@@ -10,6 +10,7 @@
 7. Remove the UnitInsignias folder if it's present and you don't wish to make use of the textures within.
 8. Edit init.sqf, initServer.sqf & initPlayerLocal.sqf as you like to enable/disable different aspects of the pack.
 
+[Tutorial Video](https://www.youtube.com/watch?v=jw6cQdyEyWY)
 
 ***
 
