@@ -1,6 +1,17 @@
 _Associated Files: MissionScripts\Logistics\\VirtualVehicleDepot_
 
-This script initiates a virtual vehicle depot spawner. It isn't pretty, but it does provide a large degree of functionality.
+This script initiates a virtual vehicle depot spawner. It could be more pretty, but it does provide a large degree of functionality.
+
+# Features
+
+The VVD (Vitual Vehicle Depot) can perform the following actions:
+* Spawn Vehicles
+* Add/Remove damage to specific parts of the vehicle
+* Change Weapons or Pylon setup where mod config allows
+* Alter vehicles cosmetics
+* Add/remove AI from each crew slot
+
+# Setup
 
 Parameters:
 * _depotSpawnerObject - The item to add the spawner addactions onto
