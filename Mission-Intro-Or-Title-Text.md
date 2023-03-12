@@ -25,8 +25,21 @@ Parameters:
 
 You may leave one or both parameters as an empty string as seen in the Ardennes example which will default to normal.
 
-`["CUSTOM TITLE", "CUSTOM LOCALE"] spawn Waldo_fnc_InfoText;`
+`["CUSTOM TITLE", "CUSTOM LOCATION","ANIMATION SELECTION"] spawn Waldo_fnc_InfoText;`
 
 This may be required when you are using a map which has a weird extension. For example, the Ardennes map from Northen Fronts has this extension: SWU_Ardennes_1940. This displays ingame in the same formatting, so it is required to manually specify the locale parameter.
 
 `["","Montherme, Belguim"] call Waldo_fnc_InfoText;`
+
+You may also wish to specify a starting animation for players. This is done via the third parameter.
+
+Options are;
+
+	"NONE" 		- No animation
+	"WALK" 		- Slow walk forward
+	"SIT" 		- Stand from sitting on floor
+	"WAKE		- Wake up and stand.
+	"WAKESLOW" 	- Much longer version of "WAKE". Character stands more cautiously.
+	"COFFIN"	- Meme input. Rise from the ground like Nosferatu.
+
+`["CUSTOM TITLE", "CUSTOM LOCATION","ANIMATION SELECTION"] spawn Waldo_fnc_InfoText;`
