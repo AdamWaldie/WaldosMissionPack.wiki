@@ -22,7 +22,7 @@ LR and SR radios are placed into an automated CEOI after use, see ACRE Automated
 
 ![Image of the ACRE2Init function call in the init.sqf](https://i.imgur.com/17lESXb.jpg)
 
-2. Uncomment the section (Remove the /* and */). Use VS code as described in the quickstart to make it easier for you.
+2. Uncomment the function call if it has been commented out (Remove the /* and */). Use VS code as described in the quickstart to make it easier for you.
 
 3. The mission maker must then specify up to three Long Rang Radio channels:
 
