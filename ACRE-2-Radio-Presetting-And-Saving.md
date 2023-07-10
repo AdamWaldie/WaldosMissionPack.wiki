@@ -38,9 +38,9 @@ Please note that all parameters must be given regardless of whether that group h
 
 Below is an example of the code, and the associated ingame setup to make this system work.
 
-![Example of a ACRE2 setup call from init.sqf](https://i.imgur.com/TqJlhgH.png)
+![Example of a ACRE2 setup call from init.sqf](https://i.imgur.com/17lESXb.jpg)
 
-![Example of Thor and Odin groups, named correctly in callsign](https://i.imgur.com/QCGhr49.png)
+![Example of Thor and Odin groups, named correctly in callsign](https://i.imgur.com/wbOvpxC.jpg)
 
 
 Channel Naming is not supported. This is due to the fundamental method required to make that function work not being possible with the approach of this pack. For channel naming to work, radios must be added via a loadout script. This is not how we approach loadouts in the pack, and as such, channel naming instead breaks the radios - therefore, I do not support it.
