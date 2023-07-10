@@ -1,4 +1,4 @@
-_Associated Files: MissionScripts\MissionFlow\ACRE2Init.sqf_
+_Associated Files: MissionScripts\MissionInit\ACRE2Init.sqf_
 
 This script allows for the automatic pre-setting of radio channels for ACRE 2 Radios based on the group name.
 
