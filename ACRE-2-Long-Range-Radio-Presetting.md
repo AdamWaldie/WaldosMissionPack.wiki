@@ -12,7 +12,7 @@ The following radios are supported:
 * AN/PC 148
 * AN/PRC 117F
 
-AN/PRC-343 Radios are automatically setup depending on the Squads callsign. See Squad Level Radios for more information, although you do not have to do anything to get that, or the CEOI to work.
+AN/PRC-343 Radios are automatically set up depending on the Squads callsign. See Squad Level Radios for more information, although you do not have to do anything to get that, or the CEOI to work.
 
 LR and SR radios are placed into an automated CEOI after use, see ACRE Automated CEOI for more details. Babel support and Language Documentation is also available - See ACRE Babel Activation for more details.
 
