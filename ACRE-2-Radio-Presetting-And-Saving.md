@@ -1,18 +1,16 @@
 _Associated Files: MissionScripts\MissionFlow\ACRE2Init.sqf_
 
-This script allows for the automatic pre-setting of radio channels for ACRE 2 Radios based on the group name and the radio type.
+This script allows for the automatic pre-setting of radio channels for ACRE 2 Radios based on the group name.
 
-This script Must only be called from the init.sqf, and by default, is commented out in the supplied pack.
+This script Must only be called from the init.sqf.
 
-Your group must be named in the editor, and must match the name given in the parameters.
+Your group must be named in the editor, you should use the CBA lobby screen naming functionality as well, and finally, ingame group names must match the name given in the parameters.
 
 The following radios are supported:
-* AN/PRC 343
+* AN/PRC 343 (Setup Automatically and without manual setup in the parameters)
 * AN/PRC 152
 * AN/PC 148
 * AN/PRC 117F
-
-Vehicle radios cannot be set in this way.
 
 ## Setup And Examples
 
