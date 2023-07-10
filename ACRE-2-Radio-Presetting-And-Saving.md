@@ -12,27 +12,27 @@ The following radios are supported:
 * AN/PC 148
 * AN/PRC 117F
 
+AN/PRC-343 Radios are automatically setup depending on the Squads callsign. See Squad Level Radios for more information, although you do not have to do anything to get that, or the CEOI to work.
+
+LR and SR radios are placed into an automated CEOI after use, see ACRE Automated CEOI for more details. Babel support and Language Documentation is also available - See ACRE Babel Activation for more details.
+
 ## Setup And Examples
 
 1. In the init.sqf find the ACRE 2 setup section. It should look similar to the below:
 
-![Image of the ACRE2Init function call in the init.sqf](https://i.imgur.com/HlIns4C.png)
+![Image of the ACRE2Init function call in the init.sqf](https://i.imgur.com/17lESXb.jpg)
 
-2. Uncomment the section (Remove the /* and */). Use VS code as described in th quickstart to make it easier for you.
+2. Uncomment the section (Remove the /* and */). Use VS code as described in the quickstart to make it easier for you.
 
-![Image of the ACRE2Init function call in the init.sqf](https://i.imgur.com/CtiJHVw.png)
+3. The mission maker must then specify up to three Long Rang Radio channels:
 
-3. The mission maker must then specify the radio channels each radio will be set to for each group with the following format:
+`["Callsign",[channel_num_1,channel_num_2,channel_num_3]]`
 
-`["Callsign",343RadioChannel,152RadioChannel,148RadioChannel,117FRadioChannel]`
+Where the "Callsign" matches the group name you entered in the group's Callsign attribute.
 
-Where the "Callsign" matches the group name you have entered in the Callsign attribute of the group.
+![Example of the Callsign in a group init](https://i.imgur.com/wbOvpxC.jpg)
 
-![Example of the Callsign in a group init](https://i.imgur.com/QCGhr49.png)
-
-Where 343RadioChannel matches the number you wish the 343 Radio to be set to. Be aware that Blocks are not noted programmatically, so Block 1, Channel 15, will be 15, whereas Block 2, Channel 1, will be 17.
-
-Where 152RadioChannel, 148RadioChannel & 117FRadioChannel radio channels are selected to the mission maker's requirement.
+And where channel_num_1,channel_num_2 and channel_num_3 indicate up to three channels you want that groups Long Range Radio holders to be tuned into. Channels will be set from left to right, starting at channel_num_1 and ending at channel_num_3. Channels will also be set on the shortest range radio first - so the 152 and 148 first, followed by the 117F. Channels will only be assigned if the player has enough LR radios to set the number of channels.
 
 Please note that all parameters must be given regardless of whether that group has or has not got any of those radios and that each line bar the last should have a comma at the end.
 
@@ -43,4 +43,4 @@ Below is an example of the code, and the associated ingame setup to make this sy
 ![Example of Thor and Odin groups, named correctly in callsign](https://i.imgur.com/QCGhr49.png)
 
 
-Please note that this script is designed for accessibility over controllability. As such multiple radios of the same type will be set to the same radio channel. This is due to the radios not being added via specific targets and instead being tuned on the player. I am currently investigating alternative implementations which would not require as much detail from you, the end user, to remedy this.
+Channel Naming is not supported. This is due to the fundamental method required to make that function work not being possible with the approach of this pack. For channel naming to work, radios must be added via a loadout script. This is not how we approach loadouts in the pack, and as such, channel naming instead breaks the radios - therefore, I do not support it.
