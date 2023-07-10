@@ -16,6 +16,8 @@ Example:
 Should only really be called from ACRE2Init.sqf and not manually.
 
 
+## Setup
+
 The below example CEOI will use the same setup as seen in the ACRE2 Long Range Radio & Short Range Radio Presetting documentation. See those for details.
 
 Here is that for your reference: Each number is a Long Range Radio assignment for one of the following - 152,148,117F.
