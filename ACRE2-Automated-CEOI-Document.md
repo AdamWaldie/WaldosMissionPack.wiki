@@ -13,10 +13,8 @@ _SquadCallsigns - from ACRE2Init.sqf - contains a list of callsigns only
 
 Example:
 
-Should only really be called from ACRE2Init.sqf and not manually
-[[1,5,7],["Viking-1","Viking-2"]] call Waldo_fnc_CreateACRECEOI;
+Should only really be called from ACRE2Init.sqf and not manually.
 
-This wiki exists purely as a feature walkthrough.
 
 The below example CEOI will use the same setup as seen in the ACRE2 Long Range Radio & Short Range Radio Presetting documentation. See those for details.
 
