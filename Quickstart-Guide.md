@@ -25,7 +25,7 @@
 
 ### IF USING ACRE2
 * Player groups must be given a callsign (Click on the group --> Callsign) & have that callsign and radio frequencies assigned in init.sqf
-* See [ACRE 2 Radio Presetting And Saving](https://github.com/AdamWaldie/WaldosMissionPack/wiki/ACRE-2-Radio-Pre-setting-And-Saving) for more details.
+* See [ACRE 2 Radio Presetting And Saving](https://github.com/AdamWaldie/WaldosMissionPack/wiki/ACRE-2-Long-Range-Radio-Presetting) for more details.
 
 # Full Pack Features
 While this quickstart guide will setup the bare minimum of what is available in the pack, you may wish to reference [Feature Tutorials](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Feature-Tutorials), which provides a more comprehensive look at using the packs features.
