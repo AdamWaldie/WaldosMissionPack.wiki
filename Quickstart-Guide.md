@@ -24,7 +24,7 @@
 ## **Step 7: Edit Initialization Files**
 - Edit `init.sqf`, `initServer.sqf`, & `initPlayerLocal.sqf` as you like to enable/disable different aspects of the pack.
 
-## **Step 8: Explore The Missionscripts For Things You Might Want To Use (Optional)**
+## **Step 8: Explore The Mission Framework For Things You Might Want To Use (Optional)**
 - The pack is "packed" full of scripts and helpers for you to utilise. Every script is heavily documented and provides example calls for you to quickly and easily understand and use.
 
 ***
