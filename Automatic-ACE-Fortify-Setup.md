@@ -25,7 +25,8 @@ The function takes the following parameters:
 ### Example
 
 ```sqf
-[this, west, 6000] call Waldo_fnc_AutoFortifySetup;```
+[this, west, 6000] call Waldo_fnc_AutoFortifySetup;
+```
 
 
 ## Budget updates
@@ -41,8 +42,9 @@ ACE Fortify Budget Function can be used to update the given sides budget.
   None
 
  Example:
-  ```sqf
-  [west, -250, false] call ace_fortify_fnc_updateBudget```
+```sqf
+  [west, -250, false] call ace_fortify_fnc_updateBudget
+```
 
 ## Zeus Budget Module
 
