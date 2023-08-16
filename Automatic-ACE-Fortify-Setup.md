@@ -48,4 +48,4 @@ ACE Fortify Budget Function can be used to update the given sides budget.
 
 ## Zeus Budget Module
 
-I have also created a ZEN module which allows you to do this via Zeus during the mission if desired.
+I have also created a ZEN module which allows you to do this via Zeus during the mission if desired. You can find out how it works on the [Waldos Mission Pack Zeus Modules](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Mission-Pack-Zeus-Modules) page.
