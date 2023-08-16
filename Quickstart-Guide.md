@@ -1,5 +1,3 @@
-# Waldos Mission Pack Quickstart Guide
-
 ## **Step 1: Download Required Files**
 - Download the [latest Waldos Mission Pack](https://github.com/AdamWaldie/WaldosMissionPack/releases/latest) (labelled as WMP-VersionNumber.zip) & the accompanying compositions.
 
