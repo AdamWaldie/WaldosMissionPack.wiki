@@ -62,15 +62,16 @@ Params:
 * _crate - object to populate (Passed from module where thee classname of the box is defined)
 * _size - scalar value to multiply medical supplycompliment
 * _crateSupplyside - (STRING) the side that the crate will populate equipment from. Options: west,east,independent,civilian
-* _fullCompliment - boolean (true/false) variable to dennote whether everything is to be added, or just that related to weapons & ammo
+* _weaponsAttachmentsUniforms - boolean (true/false) variable to dennote whether weapons, weapon attachments, equipment and clothing should be added.
+* _includeLaunchersAndLauncherAmmo - boolean (true/false) variable to dennote whether launchers and their ammo should be added.
 
 Where the call is as follows:
 
-`[_crate, _size, _crateSupplyside, _fullCompliment] spawn Waldo_fnc_SupplyCratePopulate;`
+`[_crate, _size, _crateSupplyside, _fullCompliment, _includeLaunchersAndLauncherAmmo ] spawn Waldo_fnc_SupplyCratePopulate;`
 
 e.g.
 
-`[this, 1, west, false] spawn Waldo_fnc_SupplyCratePopulate;`
+`[this, 1, west, false, true] spawn Waldo_fnc_SupplyCratePopulate;`
 
 ## Medical Crate
 This function populates an advanced medical crate, with the option to enable the box as a field hospital if desired.
