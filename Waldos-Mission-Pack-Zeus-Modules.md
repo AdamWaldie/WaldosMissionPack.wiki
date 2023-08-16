@@ -25,6 +25,12 @@ The supply crate interface allows the Zeus to select the size of resupply availa
 
 The medical crate interface allows the Zeus to select the size of medical resupply available in the crate and whether to make the crate an ACE field hospital for improved medical proficiency for medical personnel in the surrounding area.
 
+# Fortify Budget Module
+
+This module requires the [Automatic Fortify Setup](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Automatic-ACE-Fortify-Setup), or ACE Fortify being active. It allows for the alteration of the fortify budget in zeus, without the need for manual scripting.
+
+![Fortify Budget Module GUI](https://i.imgur.com/GYunnuf.jpg)
+
 # ENDEX Module
 
 The ENDEX module performs the following actions:
@@ -38,12 +44,6 @@ It does NOT end the mission.
 
 An example of it in use can be seen below:
 ![Zeus Endex execution example](https://i.imgur.com/PBpewY8.png)
-
-# Fortify Budget Module
-
-This module requires the [Automatic Fortify Setup](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Automatic-ACE-Fortify-Setup), or ACE Fortify being active. It allows for the alteration of the fortify budget in zeus, without the need for manual scripting.
-
-![Fortify Budget Module GUI](https://i.imgur.com/GYunnuf.jpg)
 
 # Mission End
 
