@@ -18,7 +18,7 @@ Zeus-spawned crates use the same class names as the standard [Logistics System](
 ## Supply Crate Interace
 ![Zeus Interface of supply crate spawner](https://i.imgur.com/FGdpMzr.png)
 
-The supply crate interface allows the Zeus to select the size of resupply available in the crate, which side to draw players gear from, and whether to include all items or just ammo and launchers.
+The supply crate interface allows the Zeus to select the size of resupply available in the crate, which side to draw players gear from, and whether to include equipment, weapons, attachments and items, launchers and launcer ammo, or just ammo.
 
 ## Medical Supply Crate Interface
 ![Zeus Interface of Medical Crate Spawner](https://i.imgur.com/7aZPysV.png)
