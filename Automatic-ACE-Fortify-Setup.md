@@ -26,3 +26,24 @@ The function takes the following parameters:
 
 ```sqf
 [this, west, 6000] call Waldo_fnc_AutoFortifySetup;
+
+
+## Budget updates
+
+ACE Fortify Budget Function can be used to update the given sides budget.
+
+ Arguments:
+  0: Side <SIDE>
+  1: Change <NUMBER> (default: 0)
+  2: Display hint <BOOL> (default: true)
+
+ Return Value:
+  None
+
+ Example:
+  ```sqf
+  [west, -250, false] call ace_fortify_fnc_updateBudget
+
+## Zeus Budget Module
+
+I have also created a ZEN module which allows you to do this via Zeus during the mission if desired.
