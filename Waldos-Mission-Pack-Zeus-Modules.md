@@ -16,7 +16,7 @@ All Zeus modules provided by this pack can be found in Modules --> Waldos Missio
 Zeus-spawned crates use the same class names as the standard [Logistics System](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Logistics-System,-Starter-Crates-And-Quartermaster), so changing the crates will carry over into zeus.
 
 ## Supply Crate Interace
-![Zeus Interface of supply crate spawner](https://i.imgur.com/FGdpMzr.png)
+![Zeus Interface of supply crate spawner](https://i.imgur.com/iuiulsL.jpg)
 
 The supply crate interface allows the Zeus to select the size of resupply available in the crate, which side to draw players gear from, and whether to include equipment, weapons, attachments and items, launchers and launcer ammo, or just ammo.
 
@@ -38,6 +38,12 @@ It does NOT end the mission.
 
 An example of it in use can be seen below:
 ![Zeus Endex execution example](https://i.imgur.com/PBpewY8.png)
+
+# Fortify Budget Module
+
+This module requires the [Automatic Fortify Setup](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Automatic-ACE-Fortify-Setup), or ACE Fortify being active. It allows for the alteration of the fortify budget in zeus, without the need for manual scripting.
+
+![Fortify Budget Module GUI](https://i.imgur.com/GYunnuf.jpg)
 
 # Mission End
 
