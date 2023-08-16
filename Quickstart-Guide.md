@@ -18,13 +18,10 @@
 ## **Step 5: Configure AI Behavior**
 - Set Waldo's AI Tweak mode in the `init.sqf` (DAY or NIGHT modes) as labelled in the `init.sqf` file.
 
-## **Step 6: Optional Texture Management**
-- Remove the `UnitInsignias` folder if present and you do not wish to use the textures within.
-
-## **Step 7: Edit Initialization Files**
+## **Step 6: Edit Initialization Files**
 - Edit `init.sqf`, `initServer.sqf`, & `initPlayerLocal.sqf` as you like to enable/disable different aspects of the pack.
 
-## **Step 8: Explore The Mission Framework For Things You Might Want To Use (Optional)**
+## **Explore The Mission Framework For Things You Might Want To Use (Optional)**
 - The pack is "packed" full of scripts and helpers for you to utilise. Every script is heavily documented and provides example calls for you to quickly and easily understand and use.
 
 ***
