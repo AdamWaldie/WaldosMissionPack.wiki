@@ -11,7 +11,7 @@ The pack has two aims:
 2. To provide extensive documentation to assist in understanding the pack and, if so desired, the wider Arma programming world.
 
 # Want to Support Development?
-<a href="https://www.buymeacoffee.com/TheWaldo123" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" style="height: 21px; width: 94px" ></a>
+<a href="https://www.buymeacoffee.com/thewaldo123" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/blue_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
 
 # Quickstart Guide and Tutorials
 I maintain this wiki regularly and keep it updated with tutorials on the vast majority of features in the pack and provide a quickstart guide:
