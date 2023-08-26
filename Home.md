@@ -15,7 +15,6 @@ I maintain this wiki regularly and keep it updated with tutorials on the vast ma
 * [Quickstart Guide ](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Quickstart-Guide)
 * [Feature Tutorials](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Feature-Tutorials)
 * [Waldos Mission Pack Zeus Modules](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Waldos-Mission-Pack-Zeus-Modules)
-* [Quickstart Tutorial Video](https://www.youtube.com/watch?v=jw6cQdyEyWY) (Sleep Deprived Edition)
 
 # Pack Features
 - Loadout saving and respawn system
