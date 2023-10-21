@@ -15,5 +15,5 @@ The logic behind this setup is as follows:
     * In the case of the above example SUNRAY is Block 1, Foxhound is Block 2 and so on.
     * If a callsign then has a number, its channel is set to that number in the block.
     * If a callsign does not have a number, its channel is assigned based on the lowest number available in that block.
-3. If any of this fails, it assigns each squad a unique channel working backwards from 256.
+3. If any of this fails, it assigns each squad a unique channel working backwards from 256. If a double up is detected due to a conflict in logic, the channel is set to the highest available.
 
