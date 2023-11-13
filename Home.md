@@ -8,7 +8,7 @@ Created initially for the mission makers of the Rooster Teeth Discord Arma group
 
 The pack has two aims:
 1. To provide an easy-to-use and supportive pack of functions and compositions to help newer, or less programmatically inclined, members of the mission maker community
-2. To provide extensive documentation to assist in understanding the pack and, if so desired, the wider Arma programming world.
+2. To provide extensive documentation to assist in understanding the pack and, if so desired, the wider Arma programming world. A specific choice was made to tailor the pack so that it is as easy as possible to read and reverse engineer at the expense of some efficiency. This shouldn't be impactful in any meaningful way.
 
 # Quickstart Guide and Tutorials
 I maintain this wiki regularly and keep it updated with tutorials on the vast majority of features in the pack and provide a quickstart guide:
