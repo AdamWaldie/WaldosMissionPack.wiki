@@ -1,38 +1,80 @@
-_Associated Files: MissionScripts\MissionFlow\infoText.sqf_
+_Associated Files: MissionScripts\MissionFlowAndUi\infoText.sqf_
 
-This feature is designed to create a formatted and easily customised title text sequence to run on mission start, displaying the following information:
-1. Mission Title (Pulled from the description.ext or manually specified by the mission maker)
-2. Mission Time/Date (Automatic) (Available in longhand and shorthand versions)
-3. Name of the map the mission is on (Customisable directly by the mission maker)
-4. Grid reference of the player at the time of the title. (Automatic)
-5. Group name, Player Rank and Player Name. (Automatic)
+Displays an animated title sequence when a player loads into the mission. It fades the screen to black, types out the current in-game time and date, then reveals the mission title, location, player's grid reference, rank, name, and group — colour-coded by side.
 
-By default, an uncustomised version of this will run via the init.sqf.
+The sequence runs automatically from `init.sqf` with no required setup. Mission makers can optionally customise the title text, location name, date format, and a player animation.
 
-## Setup And Examples
+**Displayed information:**
+1. Mission title — pulled from `description.ext` automatically, or overridden by the mission maker
+2. In-game time and date — automatic (short or long format)
+3. Map name — pulled from `worldName`, or overridden
+4. Player's grid reference at the time of the intro — automatic
+5. Player rank, name, and group ID — automatic, colour-coded by side
 
-Can be called on mission start via missionParameters.sqf with setup.
+---
 
-Or via the the use of the following command, edited with string for the desired segmentation
-Introduction Text - Cool Introduction stuff like location, date, time and mission name and locale
-There are two parameters. The Name Of The Mission & The locale of the mission.
+## Parameters
 
-This is the most basic iteration, it automatically grabs the mission title & location based on description.ext for title, and worldName for location.
-`[] spawn Waldo_fnc_ENDEX;`
+| # | Type | Default | Description |
+|---|---|---|---|
+| 0 | STRING | `""` | Custom mission title. Leave empty to use `onLoadName` from `description.ext` |
+| 1 | STRING | `""` | Custom location name. Leave empty to use the map's `worldName` |
+| 2 | BOOL | `false` | `true` = long date format ("3rd November 2024"), `false` = short ("3/11/2024") |
+| 3 | STRING | `"NONE"` | Player animation to play during the intro (see below) |
 
-There are date formats that can be used, short format and long format. This is a boolean value and defaults to false (short date) if left blank.
-Short Date Format is "01/11/2010"
-Long Date Format is "1st November 2010"
-The date can be overwritten with a direct string input on line 91 - useful for fictional dates in Star Wars and Warhammer 40k.
+---
 
-You can also customise the information text directly, by providing additional parameters. The first additional entry will be the title, while the second will be the location. An example use is in the example mission.
-An animation can also be specified in the third argument by inputting a String. Options are;
+## Basic Usage
 
-	"NONE" 		- No animation
-	"WALK" 		- Slow walk forward
-	"SIT" 		- Stand from sitting on floor
-	"WAKE		- Wake up and stand.
-	"WAKESLOW" 	- Much longer version of "WAKE". Character stands more cautiously.
-	"COFFIN"	- Meme input. Rise from the ground like Nosferatu.
+Minimum call — title and location pulled automatically from `description.ext` and `worldName`:
 
-`["CUSTOM TITLE", "CUSTOM LOCATION",LONG OR SHORT DATE,"ANIMATION SELECTION"] spawn Waldo_fnc_InfoText;`
+```sqf
+[] spawn Waldo_fnc_InfoText;
+```
+
+Custom title and location:
+
+```sqf
+["Operation Iron Fist", "Altis"] spawn Waldo_fnc_InfoText;
+```
+
+Long date format:
+
+```sqf
+["Operation Iron Fist", "Altis", true] spawn Waldo_fnc_InfoText;
+```
+
+With an intro animation:
+
+```sqf
+["Operation Iron Fist", "Altis", false, "WAKE"] spawn Waldo_fnc_InfoText;
+```
+
+---
+
+## Animation Options
+
+| Value | Description |
+|---|---|
+| `"NONE"` | No animation (default) |
+| `"WALK"` | Slow walk forward |
+| `"SIT"` | Stand up from sitting on the floor |
+| `"WAKE"` | Wake up and stand |
+| `"WAKESLOW"` | Longer, more cautious version of WAKE |
+| `"COFFIN"` | Rise from the ground (meme input) |
+
+---
+
+## Date Format Override
+
+To display a completely custom date string — useful for fictional settings (Star Wars, Warhammer 40k) — edit line 91 of `infoText.sqf` and set the `_date` variable directly:
+
+```sqf
+_date = "Day 14 of the Third Month, 994.M41";
+```
+
+---
+
+## Related Functions
+
+For runtime text overlays during the mission (not just mission start), see [Mission UI Text Overlays](https://github.com/AdamWaldie/WaldosMissionPack/wiki/Mission-UI-Text-Overlays).
